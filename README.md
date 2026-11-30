@@ -4,6 +4,6 @@ Phone-playable 3D Pong games built by Pi coding agent during local Inkling 2 Min
 
 - Live (once deployed): https://pong-tests.patrob.workers.dev
 - MacBook build (IQ4, Pi on the MacBook Pro): [/macbook/](https://pong-tests.patrob.workers.dev/macbook/)
-- Mini build (2-bit): not built yet; reserved at [/mini/](https://pong-tests.patrob.workers.dev/mini/)
+- Mini build (2-bit, Pi on the Mac Mini): [/mini/](https://pong-tests.patrob.workers.dev/mini/)
 
-Deploy is a GitHub Action on push to `main` (`ubuntu-latest`, wrangler). It needs repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+Deploy is `npx wrangler deploy` from a machine already logged into Cloudflare (same path as space-pup). There is no GitHub Actions deploy.
