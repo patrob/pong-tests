@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D Pong tests</title>
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    background: #0a0e1a; color: #fff;
+    font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+    min-height: 100%;
+  }
+  main {
+    max-width: 28rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 3rem;
+  }
+  h1 { font-size: 1.75rem; margin: 0 0 0.4rem; }
+  p.lede { color: #9aa3b5; margin: 0 0 1.75rem; line-height: 1.45; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.85rem; }
+  a.card, .card.disabled {
+    display: block;
+    padding: 1.1rem 1.2rem;
+    border-radius: 14px;
+    text-decoration: none;
+    color: inherit;
+    background: #142033;
+    border: 1px solid #24314a;
+  }
+  a.card:active, a.card:hover { background: #1b2a44; }
+  .card h2 { margin: 0 0 0.25rem; font-size: 1.15rem; }
+  .card p { margin: 0; color: #9aa3b5; font-size: 0.95rem; }
+  .card.disabled { opacity: 0.65; }
+  .tag {
+    display: inline-block;
+    margin-top: 0.65rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #33cc66;
+  }
+  .tag.wait { color: #ffb347; }
+</style>
+</head>
+<body>
+<main>
+  <h1>3D Pong tests</h1>
+  <p class="lede">Games built by Pi on local Inkling 2 Mini models. Play on your phone; drag or use the on-screen buttons to move your paddle.</p>
+  <ul>
+    <li>
+      <a class="card" href="/macbook/">
+        <h2>MacBook</h2>
+        <p>Built by Pi with the IQ4 model on the MacBook Pro. Camera sits behind your green paddle.</p>
+        <span class="tag">Play</span>
+      </a>
+    </li>
+    <li>
+      <div class="card disabled">
+        <h2>Mini</h2>
+        <p>The Mini 2-bit build did not run. This slot is reserved for when it does.</p>
+        <span class="tag wait">Not built yet</span>
+      </div>
+    </li>
+  </ul>
+</main>
+</body>
+</html>

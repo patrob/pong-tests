@@ -1,0 +1,9 @@
+{
+  "name": "pong-tests",
+  "account_id": "c1f08963699786005fd693c8c54bbc94",
+  "compatibility_date": "2026-11-30",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public"
+  }
+}
